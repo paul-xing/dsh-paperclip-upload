@@ -1,0 +1,34 @@
+{
+  "name": "dsh-paperclip-upload",
+  "version": "1.0.0",
+  "description": "Paperclip upload button for the DeepSeek Harness Web UI: pick a desktop file, upload it into the session workspace uploads/ directory, and get a 📄 filename in the composer.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/paul-xing/dsh-paperclip-upload.git"
+  },
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "upload",
+    "dsh-plugin"
+  ],
+  "dsh": {
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ],
+      "platform": "web"
+    }
+  }
+}
